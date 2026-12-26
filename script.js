@@ -26,7 +26,14 @@ if('IntersectionObserver' in window){
 addEventListener('scroll',()=>{
   const max=root.scrollHeight-innerHeight;
   $('#bar').style.width=(max>0?scrollY/max*100:0)+'%';
+  $('#up').classList.toggle('show',scrollY>500);
 },{passive:true});
+
+$$('.card').forEach(c=>c.addEventListener('pointermove',e=>{
+  const r=c.getBoundingClientRect();
+  c.style.setProperty('--x',e.clientX-r.left+'px');
+  c.style.setProperty('--y',e.clientY-r.top+'px');
+}));
 
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
   const words=['Accountant','Developer','Tally ERP / TallyPrime','PHP & MySQL','Python Programming'], out=$('#typed');
