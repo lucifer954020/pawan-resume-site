@@ -2,7 +2,7 @@
 
 ![Pawan Kumar](assets/banner.svg)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-38a5ff?style=for-the-badge)](https://pawankumarportfolio7.netlify.app) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/pawankumar8515) [![Email](https://img.shields.io/badge/Email-Write%20to%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pawankumar8515@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-38a5ff?style=for-the-badge)](https://pawankumarportfolio7.netlify.app) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/pawankumar8515) [![Email](https://img.shields.io/badge/Email-Write%20to%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pawansingh85155643@gmail.com)
 
 [📄 Resume PDF](assets/Pawan_Kumar_Resume.pdf) &nbsp;•&nbsp; [📝 Resume Word](assets/Pawan_Kumar_Resume.docx)
 
@@ -25,7 +25,7 @@ Working as an Accountant, responsible for maintaining and updating financial rec
 
 ## 🚀 Featured Project
 
-### [Rana Sir Birthday Website](https://pawankumar8515.unaux.com/)
+### [Birthday Website](https://pawankumar8515.unaux.com/)
 `Full-Stack Web Development` · `Personal Project` · `12/2026`
 
 A dynamic, interactive birthday website.
@@ -59,12 +59,16 @@ A dynamic, interactive birthday website.
 - Relevant Subjects: Algebra, Calculus, Linear Algebra, Real Analysis, Probability & Statistics, Differential Equations and Numerical Analysis.
 - Additional Coursework: Essentials of Python, Statistics with R and Financial Database & Analysis Software.
 
+[View document](https://drive.google.com/file/d/1QQvKf4Y__08_Q4H6Y3w7eWJgnqxoKCWN/view?usp=sharing)
+
 ### National Trade Certificate · Mechanic Diesel (NSQF Level 4)
 Government ITI, Hathwa, Gopalganj, Bihar · `08/2020 – 11/2022`
 
 - Successfully passed the All India Trade Test (AITT) in November 2022.
 - Awarded the National Trade Certificate (NTC).
 - Certificate issued on 10 March 2023.
+
+[View document](https://drive.google.com/file/d/1lNDTP5OJ4XHkckhwSLCm_Ui_OgKHa2VJ/view?usp=sharing)
 
 ## 🏅 Certificate
 
@@ -78,7 +82,7 @@ English · Hindi
 
 | | |
 |---|---|
-| Email | [pawankumar8515@gmail.com](mailto:pawankumar8515@gmail.com) |
+| Email | [pawansingh85155643@gmail.com](mailto:pawansingh85155643@gmail.com) |
 | Phone | +91 7739386518 |
 | Location | Delhi, India |
 | Portfolio | [pawankumarportfolio7.netlify.app](https://pawankumarportfolio7.netlify.app) |

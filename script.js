@@ -36,7 +36,7 @@ $$('.card').forEach(c=>c.addEventListener('pointermove',e=>{
 }));
 
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
-  const words=['Accountant','Developer','Tally ERP / TallyPrime','PHP & MySQL','Python Programming'], out=$('#typed');
+  const words=['Accountant','Tally ERP / TallyPrime','PHP & MySQL','Python Programming'], out=$('#typed');
   let w=0,n=0,dir=1;
   (function type(){
     n+=dir; out.textContent=words[w].slice(0,n)||'\u00a0';
