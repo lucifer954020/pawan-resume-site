@@ -2,4 +2,4 @@
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1722"/><stop offset="1" stop-color="#14518a"/></linearGradient></defs>
 <rect width="1200" height="300" rx="24" fill="url(#g)"/><circle cx="1050" cy="60" r="150" fill="#38a5ff" opacity=".15"/><circle cx="960" cy="290" r="110" fill="#38a5ff" opacity=".1"/>
 <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle"><text x="600" y="140" font-size="76" font-weight="bold" fill="#fff">Pawan Kumar</text>
-<text x="600" y="200" font-size="30" fill="#7cc4ff">Accountant  |  Developer  |  Delhi, India</text></g></svg>
+<text x="600" y="200" font-size="30" fill="#7cc4ff">Accountant  |  Delhi, India</text></g></svg>
