@@ -25,7 +25,7 @@ Working as an Accountant, responsible for maintaining and updating financial rec
 
 ## 🚀 Featured Project
 
-### [Birthday Website](https://pawankumar8515.unaux.com/)
+### Birthday Website
 `Full-Stack Web Development` · `Personal Project` · `12/2026`
 
 A dynamic, interactive birthday website.
